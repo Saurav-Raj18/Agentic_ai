@@ -1,0 +1,171 @@
+12:03:37  INFO      root — Logging initialised → logs\news_agent_20260321.log
+12:03:37  INFO      __main__ — ============================================================
+12:03:37  INFO      __main__ — AI News Agent starting…
+12:03:37  INFO      __main__ —   Topics    : ['technology', 'artificial intelligence', 'science', 'business']
+12:03:37  INFO      __main__ —   Keywords  : ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:03:37  INFO      __main__ — ============================================================
+12:03:37  INFO      tools.news_fetcher — Fetching news for topic: technology
+12:03:38  INFO      tools.trends_fetcher — Fetching Google Trends for: ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:03:38  WARNING   tools.trends_fetcher — Google Trends fetch failed for chunk ['AI', 'Python', 'LangChain', 'ChatGPT']: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+12:03:38  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:03:38  INFO      tools.news_fetcher — Fetching news for topic: artificial intelligence
+12:03:38  INFO      tools.news_fetcher —   Got 4 articles via NewsAPI
+12:03:38  INFO      tools.news_fetcher — Fetching news for topic: science
+12:03:38  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:03:38  INFO      tools.news_fetcher — Fetching news for topic: business
+12:03:39  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:03:40  INFO      tools.trends_fetcher — Trends collected: 4 keywords
+12:03:40  CRITICAL  __main__ — Graph execution crashed: 1 validation error for ChatOpenAI
+__root__
+  Client.__init__() got an unexpected keyword argument 'proxies' (type=type_error)
+Traceback (most recent call last):
+  File "C:\Users\Acer\Desktop\Agentic_ai\news_agent\main.py", line 69, in run_agent
+    final_state: AgentState = news_agent_graph.invoke(initial_state)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\__init__.py", line 1551, in invoke
+    for chunk in self.stream(
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\__init__.py", line 1290, in stream
+    for _ in runner.tick(
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\runner.py", line 56, in tick
+    run_with_retry(t, retry_policy)
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\retry.py", line 29, in run_with_retry
+    task.proc.invoke(task.input, config)
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\utils\runnable.py", line 385, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\utils\runnable.py", line 167, in invoke
+    ret = context.run(self.func, input, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\Desktop\Agentic_ai\news_agent\tools\summarizer.py", line 90, in summarize_node
+    llm = ChatOpenAI(
+          ^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langchain_core\load\serializable.py", line 113, in __init__
+    super().__init__(*args, **kwargs)
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\pydantic\v1\main.py", line 347, in __init__
+    raise validation_error
+pydantic.v1.error_wrappers.ValidationError: 1 validation error for ChatOpenAI
+__root__
+  Client.__init__() got an unexpected keyword argument 'proxies' (type=type_error)
+12:04:13  INFO      root — Logging initialised → logs\news_agent_20260321.log
+12:04:13  INFO      __main__ — ============================================================
+12:04:13  INFO      __main__ — AI News Agent starting…
+12:04:13  INFO      __main__ —   Topics    : ['technology', 'artificial intelligence', 'science', 'business']
+12:04:13  INFO      __main__ —   Keywords  : ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:04:13  INFO      __main__ — ============================================================
+12:04:13  INFO      tools.news_fetcher — Fetching news for topic: technology
+12:04:14  INFO      tools.trends_fetcher — Fetching Google Trends for: ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:04:14  WARNING   tools.trends_fetcher — Google Trends fetch failed for chunk ['AI', 'Python', 'LangChain', 'ChatGPT']: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+12:04:14  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:04:14  INFO      tools.news_fetcher — Fetching news for topic: artificial intelligence
+12:04:14  INFO      tools.news_fetcher —   Got 4 articles via NewsAPI
+12:04:14  INFO      tools.news_fetcher — Fetching news for topic: science
+12:04:14  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:04:14  INFO      tools.news_fetcher — Fetching news for topic: business
+12:04:14  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:04:16  INFO      tools.trends_fetcher — Trends collected: 4 keywords
+12:04:16  CRITICAL  __main__ — Graph execution crashed: Client.__init__() got an unexpected keyword argument 'proxies'
+Traceback (most recent call last):
+  File "C:\Users\Acer\Desktop\Agentic_ai\news_agent\main.py", line 69, in run_agent
+    final_state: AgentState = news_agent_graph.invoke(initial_state)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\__init__.py", line 1551, in invoke
+    for chunk in self.stream(
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\__init__.py", line 1290, in stream
+    for _ in runner.tick(
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\runner.py", line 56, in tick
+    run_with_retry(t, retry_policy)
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\retry.py", line 29, in run_with_retry
+    task.proc.invoke(task.input, config)
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\utils\runnable.py", line 385, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\utils\runnable.py", line 167, in invoke
+    ret = context.run(self.func, input, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\Desktop\Agentic_ai\news_agent\tools\summarizer.py", line 89, in summarize_node
+    client = openai.OpenAI(api_key=OPENAI_API_KEY)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\_client.py", line 123, in __init__
+    super().__init__(
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\_base_client.py", line 844, in __init__
+    self._client = http_client or SyncHttpxClientWrapper(
+                                  ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\openai\_base_client.py", line 742, in __init__
+    super().__init__(**kwargs)
+TypeError: Client.__init__() got an unexpected keyword argument 'proxies'
+12:05:49  INFO      root — Logging initialised → logs\news_agent_20260321.log
+12:05:49  INFO      __main__ — ============================================================
+12:05:49  INFO      __main__ — AI News Agent starting…
+12:05:49  INFO      __main__ —   Topics    : ['technology', 'artificial intelligence', 'science', 'business']
+12:05:49  INFO      __main__ —   Keywords  : ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:05:49  INFO      __main__ — ============================================================
+12:05:49  INFO      tools.news_fetcher — Fetching news for topic: technology
+12:05:49  INFO      tools.trends_fetcher — Fetching Google Trends for: ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:05:49  WARNING   tools.trends_fetcher — Google Trends fetch failed for chunk ['AI', 'Python', 'LangChain', 'ChatGPT']: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+12:05:50  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:05:50  INFO      tools.news_fetcher — Fetching news for topic: artificial intelligence
+12:05:50  INFO      tools.news_fetcher —   Got 4 articles via NewsAPI
+12:05:50  INFO      tools.news_fetcher — Fetching news for topic: science
+12:05:50  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:05:50  INFO      tools.news_fetcher — Fetching news for topic: business
+12:05:50  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:05:51  INFO      tools.trends_fetcher — Trends collected: 4 keywords
+12:05:51  CRITICAL  __main__ — Graph execution crashed: Client.__init__() got an unexpected keyword argument 'proxies'
+Traceback (most recent call last):
+  File "C:\Users\Acer\Desktop\Agentic_ai\news_agent\main.py", line 69, in run_agent
+    final_state: AgentState = news_agent_graph.invoke(initial_state)
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\__init__.py", line 1551, in invoke
+    for chunk in self.stream(
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\__init__.py", line 1290, in stream
+    for _ in runner.tick(
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\runner.py", line 56, in tick
+    run_with_retry(t, retry_policy)
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\pregel\retry.py", line 29, in run_with_retry
+    task.proc.invoke(task.input, config)
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\utils\runnable.py", line 385, in invoke
+    input = context.run(step.invoke, input, config, **kwargs)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\AppData\Local\Packages\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\LocalCache\local-packages\Python311\site-packages\langgraph\utils\runnable.py", line 167, in invoke
+    ret = context.run(self.func, input, **kwargs)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Acer\Desktop\Agentic_ai\news_agent\tools\summarizer.py", line 91, in summarize_node
+    http_client = httpx.Client(proxies=None)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^
+TypeError: Client.__init__() got an unexpected keyword argument 'proxies'
+12:06:04  INFO      root — Logging initialised → logs\news_agent_20260321.log
+12:06:04  INFO      __main__ — ============================================================
+12:06:04  INFO      __main__ — AI News Agent starting…
+12:06:04  INFO      __main__ —   Topics    : ['technology', 'artificial intelligence', 'science', 'business']
+12:06:04  INFO      __main__ —   Keywords  : ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:06:04  INFO      __main__ — ============================================================
+12:06:04  INFO      tools.news_fetcher — Fetching news for topic: technology
+12:06:04  INFO      tools.trends_fetcher — Fetching Google Trends for: ['AI', 'Python', 'LangChain', 'ChatGPT']
+12:06:04  WARNING   tools.trends_fetcher — Google Trends fetch failed for chunk ['AI', 'Python', 'LangChain', 'ChatGPT']: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+12:06:05  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:06:05  INFO      tools.news_fetcher — Fetching news for topic: artificial intelligence
+12:06:05  INFO      tools.news_fetcher —   Got 4 articles via NewsAPI
+12:06:05  INFO      tools.news_fetcher — Fetching news for topic: science
+12:06:05  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:06:05  INFO      tools.news_fetcher — Fetching news for topic: business
+12:06:05  INFO      tools.news_fetcher —   Got 5 articles via NewsAPI
+12:06:06  INFO      tools.trends_fetcher — Trends collected: 4 keywords
+12:06:07  INFO      tools.summarizer — Calling LLM (gpt-4o-mini) to generate digest...
+12:06:08  INFO      httpx — HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+12:06:08  INFO      openai._base_client — Retrying request to /chat/completions in 0.750908 seconds
+12:06:09  INFO      httpx — HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+12:06:09  INFO      openai._base_client — Retrying request to /chat/completions in 1.665821 seconds
+12:06:12  INFO      httpx — HTTP Request: POST https://api.openai.com/v1/chat/completions "HTTP/1.1 429 Too Many Requests"
+12:06:12  ERROR     tools.summarizer — LLM summarisation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+12:06:12  INFO      tools.email_sender — Connecting to smtp.gmail.com:587...
+12:06:14  ERROR     tools.email_sender — Email sending failed: (534, b'5.7.9 Application-specific password required. For more information, go to\n5.7.9  https://support.google.com/mail/?p=InvalidSecondFactor d2e1a72fcca58-82b03aa9619sm3771159b3a.6 - gsmtp')
+12:06:14  INFO      __main__ — ────────────────────────────────────────────────────────────
+12:06:14  INFO      __main__ — Run complete.
+12:06:14  INFO      __main__ —   Articles collected : 19
+12:06:14  INFO      __main__ —   Trends collected   : 4
+12:06:14  INFO      __main__ —   Email sent         : False
+12:06:14  WARNING   __main__ —   Errors encountered (3):
+12:06:14  WARNING   __main__ —     • Google Trends fetch failed for chunk ['AI', 'Python', 'LangChain', 'ChatGPT']: Retry.__init__() got an unexpected keyword argument 'method_whitelist'
+12:06:14  WARNING   __main__ —     • LLM summarisation failed: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+12:06:14  WARNING   __main__ —     • Email sending failed: (534, b'5.7.9 Application-specific password required. For more information, go to\n5.7.9  https://support.google.com/mail/?p=InvalidSecondFactor d2e1a72fcca58-82b03aa9619sm3771159b3a.6 - gsmtp')
+12:06:14  INFO      __main__ — ============================================================

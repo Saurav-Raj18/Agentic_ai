@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Your Daily News Digest</title>
+  <style>
+    body {
+      margin: 0; padding: 0;
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      color: #222;
+    }
+    .wrapper {
+      max-width: 640px;
+      margin: 32px auto;
+      background: #ffffff;
+      border-radius: 8px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    }
+    .header {
+      background: #1a1a2e;
+      color: #ffffff;
+      padding: 28px 32px 20px;
+    }
+    .header h1 {
+      margin: 0 0 4px;
+      font-size: 22px;
+      letter-spacing: 0.5px;
+    }
+    .header p {
+      margin: 0;
+      font-size: 13px;
+      color: #aaa;
+    }
+    .body {
+      padding: 28px 32px;
+      font-size: 15px;
+      line-height: 1.65;
+    }
+    .footer {
+      background: #f0f0f0;
+      padding: 16px 32px;
+      font-size: 12px;
+      color: #888;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrapper">
+    <div class="header">
+      <h1>📰 Daily News &amp; Trends Digest</h1>
+      <p>{{ date }} &nbsp;|&nbsp; Powered by your AI News Agent</p>
+    </div>
+    <div class="body">
+      {{ summary_html }}
+    </div>
+    <div class="footer">
+      You are receiving this because your AI News Agent ran its daily job.<br>
+      Topics tracked: {{ topics }}
+    </div>
+  </div>
+</body>
+</html>
